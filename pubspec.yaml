@@ -1,0 +1,11 @@
+name: quran_ai_app
+description: Quran Hifz with AI.
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  speech_to_text: ^6.1.1 # مكتبة الذكاء الاصطناعي للصوت
+flutter:
+  uses-material-design: true
